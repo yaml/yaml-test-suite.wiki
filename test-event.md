@@ -40,8 +40,17 @@ These are the events in test suite format:
 -DOC
 -STR
 ```
+### StreamStartEvent
+
+Beginning of the YAML Stream
+
+```
++STR
+```
 
 ### DocumentStartEvent
+
+Beginning of a document
 
 - implicit: true/false
 
@@ -54,12 +63,19 @@ DocumentStartEvent(implicit=false)
 
 ### SequenceStartEvent
 
+Beginning of a Sequence
+
 - style: flow/null
 - anchor: string
 - tag: string
 ```
-SequenceStartEvent(style=flow, anchor=myalias, tag=!!int)
-+SEQ [] &myalias !!tag
+sequence: &myalias !!seq [a, b]
+SequenceStartEvent(style=flow, anchor=myalias, tag=!!seq)
++SEQ [] &myalias !!seq
+
+sequence: &myalias
+  - a
+  - b
 SequenceStartEvent(anchor=myalias)
 +SEQ &myalias
 ```
