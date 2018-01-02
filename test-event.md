@@ -51,3 +51,15 @@ DocumentStartEvent(implicit=true)
 DocumentStartEvent(implicit=false)
 +DOC ---
 ```
+
+### SequenceStartEvent
+
+- style: flow/null
+- anchor: string
+- tag: string
+```
+SequenceStartEvent(style=flow, anchor=myalias, tag=!!int)
++SEQ [] &myalias !!tag
+SequenceStartEvent(anchor=myalias)
++SEQ &myalias
+```
