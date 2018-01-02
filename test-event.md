@@ -69,13 +69,19 @@ Beginning of a Sequence
 - anchor: string
 - tag: string
 ```
+YAML:
 sequence: &myalias !!seq [a, b]
-SequenceStartEvent(style=flow, anchor=myalias, tag=!!seq)
-+SEQ [] &myalias !!seq
-
+Event:
+SequenceStartEvent(style=flow, anchor=myalias, tag=!<tag:yaml.org,2002:seq>)
++SEQ [] &myalias !<tag:yaml.org,2002:seq>
+```
+```
+YAML:
 sequence: &myalias
   - a
   - b
+
+Event:
 SequenceStartEvent(anchor=myalias)
 +SEQ &myalias
 ```
