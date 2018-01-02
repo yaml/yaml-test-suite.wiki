@@ -52,7 +52,7 @@ Beginning of the YAML Stream
 +STR
 ```
 
-### DocumentStartEvent
+### +DOC DocumentStartEvent
 
 Beginning of a document
 
@@ -63,11 +63,11 @@ Beginning of a document
 - `DocumentStartEvent(implicit=false)`
 - `+DOC ---`
 
-### SequenceStartEvent
+### +SEQ SequenceStartEvent
 
 Beginning of a Sequence
 
-- style: flow/null (collection style is not yet represented in the test.events)
+- style: flow/block (collection style is not yet represented in the test.events)
 - anchor: string
 - tag: string
 ```
