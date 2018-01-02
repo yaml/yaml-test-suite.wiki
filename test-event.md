@@ -40,3 +40,14 @@ These are the events in test suite format:
 -DOC
 -STR
 ```
+
+### DocumentStartEvent
+
+- implicit: true/false
+
+```
+DocumentStartEvent(implicit=true)
++DOC
+DocumentStartEvent(implicit=false)
++DOC ---
+```
