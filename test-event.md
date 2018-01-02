@@ -1,3 +1,5 @@
+## Example
+
 Here is an example of a YAML file and its parsing events:
 ```
 # YAML
@@ -40,7 +42,9 @@ These are the events in test suite format:
 -DOC
 -STR
 ```
-### StreamStartEvent
+## Events
+
+### +STR StreamStartEvent
 
 Beginning of the YAML Stream
 
@@ -54,34 +58,32 @@ Beginning of a document
 
 - implicit: true/false
 
-```
-DocumentStartEvent(implicit=true)
-+DOC
-DocumentStartEvent(implicit=false)
-+DOC ---
-```
+- `DocumentStartEvent(implicit=true)`
+- `+DOC`
+- `DocumentStartEvent(implicit=false)`
+- `+DOC ---`
 
 ### SequenceStartEvent
 
 Beginning of a Sequence
 
-- style: flow/null
+- style: flow/null (collection style is not yet represented in the test.events)
 - anchor: string
 - tag: string
 ```
 YAML:
 sequence: &myalias !!seq [a, b]
-Event:
-SequenceStartEvent(style=flow, anchor=myalias, tag=!<tag:yaml.org,2002:seq>)
-+SEQ [] &myalias !<tag:yaml.org,2002:seq>
 ```
+
+- `SequenceStartEvent(style=flow, anchor=myalias, tag=!<tag:yaml.org,2002:seq>)`
+- `+SEQ &myalias !<tag:yaml.org,2002:seq>`
+
 ```
 YAML:
 sequence: &myalias
   - a
   - b
-
-Event:
-SequenceStartEvent(anchor=myalias)
-+SEQ &myalias
 ```
+
+- `SequenceStartEvent(anchor=myalias)`
+- `+SEQ &myalias`
