@@ -6,7 +6,7 @@ The Test Suite has tests with these data points:
 
 * `test-event`
 
-  A linear DSL for encoding the events produced by a parser, or the events fed to an emitter.
+  A linear DSL for encoding the events produced by a parser, or the events fed to an emitter. [[test-event]]
 
 * `out-yaml`
 
