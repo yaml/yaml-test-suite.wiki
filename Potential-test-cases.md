@@ -22,7 +22,7 @@ Parser finished before end of input at /perl5/lib/perl5/YAML/Parser.pm line 4056
 ```
 
 ## Various flow sequences with empty keys/values
-
+https://github.com/eemeli/yaml/issues/550
 ```
 % echo '---
 [c:]
@@ -65,7 +65,7 @@ c:
 ```
 
 ## Block scalars with explicit indentation & comments
-
+https://github.com/eemeli/yaml/issues/547
 ```
 % echo 'abc: |5 # no error
       # string 6
