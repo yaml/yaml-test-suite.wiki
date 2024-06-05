@@ -63,3 +63,32 @@ c:
 -DOC
 -STR
 ```
+
+## Block scalars with explicit indentation & comments
+
+```
+% echo 'abc: |5 # no error
+      # string 6
+     # string 5
+    #comment 4
+   #comment 3
+
+---
+
+|5 # error at #comment 4
+      # string 6
+     # string 5
+    #comment 4
+   #comment 3' | docker run -i --rm yamlio/alpine-runtime-perl /yaml/bin/perl-refparser-event
++STR
++DOC
++MAP
+=VAL :abc
+=VAL | # string 6\n# string 5\n
+-MAP
+-DOC
++DOC ---
+=VAL |  # string 6\n # string 5\n#comment 4\n
+-DOC
+-STR
+```
