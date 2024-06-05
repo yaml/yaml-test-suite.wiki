@@ -92,3 +92,13 @@ https://github.com/eemeli/yaml/issues/547
 -DOC
 -STR
 ```
+
+## Various playground links
+
+* https://play.yaml.io/main/parser?input=ICAgIHwKICBmb28KICBiYXIK
+* https://play.yaml.io/main/parser?input=JVlBTUwgMS4xCiVZQU1MIDEuMQotLS0K
+* https://play.yaml.io/main/parser?input=JVRBRyAhIHRhZzpjbGFya2V2YW5zLmNvbSwyMDAyOgolWUFNTCAxLjEKLS0tCg==
+* https://play.yaml.io/main/parser?input=YQouLi4KYg==
+* https://play.yaml.io/main/parser?input=LS0tICF4ICF5Cg==
+* https://play.yaml.io/main/parser?input=LS0tLQ==
+* https://play.yaml.io/main/parser?input=IlwgCiI=
