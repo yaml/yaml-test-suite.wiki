@@ -2,10 +2,10 @@
 
 libyaml had problems with it
 ```
-[?] # valid
+[?]
 ```
 ```
-[?]] # invalid
+[?]]
 ```
 ```
 % echo '[?]' | docker run -i --rm yamlio/alpine-runtime-perl /yaml/bin/perl-refparser-event
