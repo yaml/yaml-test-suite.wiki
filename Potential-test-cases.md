@@ -147,7 +147,7 @@ https://github.com/eemeli/yaml/issues/547
 
 ## Various
 
-ethiraric on matrix: 
+ethiraric on matrix wrote their parser failed on this: 
 ```
 [a: [b: c]]
 ```
