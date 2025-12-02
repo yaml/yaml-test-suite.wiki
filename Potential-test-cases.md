@@ -143,7 +143,7 @@ https://github.com/eemeli/yaml/issues/547
 * https://play.yaml.io/main/parser?input=Zm9vOiAiYmFyCiAJIAkgYmF6IAkgCSAiCg==
 * https://play.yaml.io/main/parser?input=Zm9vOiAiYmFyCgliYXoiCg==
 * https://play.yaml.io/main/parser?input=Zm9vOgogIGE6IDEKICAJYjogMg==
-
+* https://play.yaml.com/#OiA6
 
 ## Various
 
