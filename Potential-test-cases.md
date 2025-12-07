@@ -145,6 +145,7 @@ https://github.com/eemeli/yaml/issues/547
 * https://play.yaml.com#Zm9vOgogIGE6IDEKICAJYjogMg==
 
 * https://play.yaml.com/#OiA6
+* https://play.yaml.com/#eyA6a2V5OiB2YWx1ZSB9
 
 ## Various
 
